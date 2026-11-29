@@ -1,0 +1,13 @@
+{
+    "cap_nhat":  "2026-11-29T10:46:09+07:00",
+    "plugins":  {
+                    "hoatay_cnc":  {
+                                       "name":  "HoaTay CNC",
+                                       "version":  "1.0.0",
+                                       "url":  "https://drive.google.com/drive/folders/1oJVAPlSQK0FKmVoYivYRSaOkspU8P8Tp",
+                                       "tai_tay":  true,
+                                       "sha256":  "d1ca10268a39fef80bcc985adbb25e92d696f68dd48c3b23b220f562acfdfa99",
+                                       "ghi_chu":  "HoaTay CNC V1 – bản đầu cho người dùng"
+                                   }
+                }
+}
