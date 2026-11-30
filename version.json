@@ -19,10 +19,10 @@
                                        },
                     "hoatay_cnc":  {
                                        "name":  "HoaTay CNC",
-                                       "version":  "1.0.16",
-                                       "url":  "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_CNC_v1.0.16.rbz",
-                                       "sha256":  "089fbcde1a6c53881c6036219fc8a333d6bbaea7e80ee7f3f7c85bf3ce9083ab",
-                                       "ghi_chu":  "Vá gai đường dao khe V, làm trơn góc bo; ván đầu kín nhất; phay hốc vòng đồng tâm; nút Đặt tên kiểu OneClick; Ctrl+Z/Ctrl+Y, giữ phóng to khi xếp tay; bỏ qua ABF_KH/ABF_HM"
+                                       "version":  "1.1.0",
+                                       "url":  "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_CNC_V1.1.rbz",
+                                       "sha256":  "75ded565bc6e0b5cbf27e386e65d9fab83ed04ee1cdd640cb25bab1c6750e79c",
+                                       "ghi_chu":  "V1.1: xếp tay, xoay tấm, mô phỏng nhanh hơn"
                                    }
                 }
 }
