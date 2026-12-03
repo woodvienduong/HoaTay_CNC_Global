@@ -1,28 +1,28 @@
 {
-    "cap_nhat":  "2026-11-27 00:41",
-    "luu_y":  "Mã nguồn mở, gói chưa ký: SketchUp máy cài cần Loading Policy = Unrestricted.",
-    "cai_may_moi":  "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/hoatayall.rbz",
-    "plugins":  {
-                    "hoatay_box":  {
-                                       "name":  "HoaTay Box",
-                                       "version":  "2.8.7",
-                                       "url":  "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_Box_v2.8.7.rbz",
-                                       "sha256":  "547e4f35206b5ad5efd8655b7fbd7c8d1c91d739de06343d20c8e75c80852d9b",
-                                       "ghi_chu":  "Nối dọc tủ chồng: tấm đáy/nóc ở chỗ nối đổi tên thành Thanh chia ngang 1, 2… Nối ngang: hồi giữa thành Thanh chia đứng (2.8.6)."
-                                   },
-                    "hoatay_giacong":  {
-                                           "name":  "HoaTay Gia công",
-                                           "version":  "1.1.6",
-                                           "url":  "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_GiaCong_v1.1.6.rbz",
-                                           "sha256":  "0c401d18e1056215bd00bed2f34a6641b97fa8dfca044485efc566fe983c39e7",
-                                           "ghi_chu":  "Tạo hộc / Tạo cánh nhận khoang tủ áo (vách, đợt lùi vào; cánh trong nhóm; báo đỏ khoang đã có cánh / hộc); Mộng âm mặt đối diện: lỗ khoan mồi đảo theo; Ray: thêm Ray bi (hốc tai ABF_HOC_RAY) và Ray giảm chấn phụ kiện (lỗ Ø3 ABF_D3 + viền ABF_RAY), dịch ra/vào bằng ô đo"
-                                       },
-                    "hoatay_cnc":  {
-                                       "name":  "HoaTay CNC",
-                                       "version":  "1.1.0",
-                                       "url":  "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_CNC_V1.1.rbz",
-                                       "sha256":  "75ded565bc6e0b5cbf27e386e65d9fab83ed04ee1cdd640cb25bab1c6750e79c",
-                                       "ghi_chu":  "V1.1: xếp tay, xoay tấm, mô phỏng nhanh hơn"
-                                   }
-                }
+  "cap_nhat": "2026-12-03 15:30",
+  "luu_y": "Mã nguồn mở, gói chưa ký: SketchUp máy cài cần Loading Policy = Unrestricted.",
+  "cai_may_moi": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/hoatayall.rbz",
+  "plugins": {
+    "hoatay_box": {
+      "name": "HoaTay Box",
+      "version": "2.8.7",
+      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_Box_v2.8.7.rbz",
+      "sha256": "547e4f35206b5ad5efd8655b7fbd7c8d1c91d739de06343d20c8e75c80852d9b",
+      "ghi_chu": "Nối dọc tủ chồng: tấm đáy/nóc ở chỗ nối đổi tên thành Thanh chia ngang 1, 2… Nối ngang: hồi giữa thành Thanh chia đứng (2.8.6)."
+    },
+    "hoatay_giacong": {
+      "name": "HoaTay Gia công",
+      "version": "1.2.0",
+      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_GiaCong_V1.2.rbz",
+      "sha256": "d73dba67a660c662ecffe4cb8e5550a81a0b97474c8b63124ff8ff53b0ff236e",
+      "ghi_chu": "V1.2: bản người dùng HoaTay Gia công"
+    },
+    "hoatay_cnc": {
+      "name": "HoaTay CNC",
+      "version": "1.1.0",
+      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_CNC_V1.1.rbz",
+      "sha256": "75ded565bc6e0b5cbf27e386e65d9fab83ed04ee1cdd640cb25bab1c6750e79c",
+      "ghi_chu": "V1.1: xếp tay, xoay tấm, mô phỏng nhanh hơn"
+    }
+  }
 }
