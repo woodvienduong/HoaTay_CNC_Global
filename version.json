@@ -1,14 +1,14 @@
 {
-  "cap_nhat": "2026-12-03 15:30",
+  "cap_nhat": "2026-12-03 16:05",
   "luu_y": "Mã nguồn mở, gói chưa ký: SketchUp máy cài cần Loading Policy = Unrestricted.",
   "cai_may_moi": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/hoatayall.rbz",
   "plugins": {
     "hoatay_box": {
       "name": "HoaTay Box",
-      "version": "2.8.7",
-      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_Box_v2.8.7.rbz",
-      "sha256": "547e4f35206b5ad5efd8655b7fbd7c8d1c91d739de06343d20c8e75c80852d9b",
-      "ghi_chu": "Nối dọc tủ chồng: tấm đáy/nóc ở chỗ nối đổi tên thành Thanh chia ngang 1, 2… Nối ngang: hồi giữa thành Thanh chia đứng (2.8.6)."
+      "version": "1.1.0",
+      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_Box_V1.1.rbz",
+      "sha256": "2d2d4991137b84e2e1be750f1dbc03c3b58a37f4524d5b40dc141b325b2fa9dd",
+      "ghi_chu": "V1.1: tự cập nhật qua GitHub"
     },
     "hoatay_giacong": {
       "name": "HoaTay Gia công",
