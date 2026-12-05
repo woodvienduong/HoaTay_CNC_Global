@@ -12,10 +12,10 @@
     },
     "hoatay_giacong": {
       "name": "HoaTay Gia công",
-      "version": "1.2.0",
-      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_GiaCong_V1.2.rbz",
-      "sha256": "d73dba67a660c662ecffe4cb8e5550a81a0b97474c8b63124ff8ff53b0ff236e",
-      "ghi_chu": "V1.2: bản người dùng HoaTay Gia công"
+      "version": "1.3.0",
+      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_GiaCong_V1.3.rbz",
+      "sha256": "94f6564aacae2a74ce55a87c47f98abe39b1a06e558b12b444fb4c2d8c036dd7",
+      "ghi_chu": "V1.3: Tạo hộc khung lọt lòng theo đường đi hộc, cánh hộc bằng nhau + chặn giữa theo tim khe, hở âm Phủ/Giữa/Lọt lòng; Ẩn tấm / Hiện ẩn"
     },
     "hoatay_cnc": {
       "name": "HoaTay CNC",
