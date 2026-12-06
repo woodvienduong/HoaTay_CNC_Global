@@ -1,5 +1,5 @@
 {
-  "cap_nhat": "2026-12-03 18:16",
+  "cap_nhat": "2026-12-06 16:45",
   "luu_y": "Mã nguồn mở, gói chưa ký: SketchUp máy cài cần Loading Policy = Unrestricted.",
   "cai_may_moi": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/hoatayall.rbz",
   "plugins": {
@@ -19,10 +19,10 @@
     },
     "hoatay_cnc": {
       "name": "HoaTay CNC",
-      "version": "1.2.0",
-      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_CNC_V1.2.rbz",
-      "sha256": "7d1f162ea5df1f7b321337671d1a6458350dcafe9c14134920048da86414d1f1",
-      "ghi_chu": "V1.2: gia công lật mặt; góc vuông không lẹm; đường dao đúng hình vẽ; 2 máy mẫu; nhận lỗ Ø3 đa giác; báo chưa khai dao; xuất PDF tem; chữ A/B/C loại bản lề trên tem cánh"
+      "version": "1.2.1",
+      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_CNC_V1.2.1.rbz",
+      "sha256": "7bfbbd6adfb1e17036d6805b3496d5a20887e3176c96021862af074080194985",
+      "ghi_chu": "V1.2.1: lật mặt không thêm ván + xén lấy gốc đúng; bỏ báo khe hẹp; tấm lật tô tím + 2 tem MẶT CHÍNH/MẶT PHỤ; tên vật liệu tự xuống hàng; lỗ nhỏ hơn dao/khoan không có dao đúng cỡ dùng dao có sẵn; mẫu máy 1 đầu dao 4 mm; thứ tự layer cùng dao; dồn ván cuối lấy ván thừa; bảng Layer cập nhật ngay; xếp ván, mô phỏng nhanh hơn"
     }
   }
 }
