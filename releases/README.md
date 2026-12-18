@@ -1,7 +1,7 @@
 # Gói cài HoaTay (mã nguồn mở)
 
-Bản hiện tại: Box 2.8.3, Gia công 1.1.1, CNC 1.0.16 – chưa ký.
+Gói chưa ký: SketchUp → Extensions → Extension Manager → bánh răng → **Loading Policy = Unrestricted**.
 
-**Cài máy mới:** tải `hoatayall.rbz` (cả 3 plugin). SketchUp → Extensions → Extension Manager → bánh răng → **Loading Policy = Unrestricted** → Install Extension → chọn file → mở lại SketchUp.
+**Cài máy mới:** tải từng gói bản mới nhất trong thư mục này (HoaTay Box, HoaTay Gia công, HoaTay CNC – link ở `version.json` gốc kho) → Install Extension → chọn file → mở lại SketchUp.
 
-Máy mới tự có Thư viện box, kịch bản dựng hình, bộ luật mẫu của xưởng. Plugin tự cập nhật đọc `version.json` ở gốc kho.
+Plugin tự cập nhật đọc `version.json` ở gốc kho.
