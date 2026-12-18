@@ -19,10 +19,11 @@
     },
     "hoatay_cnc": {
       "name": "HoaTay CNC",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_CNC_V1.3.0.rbz",
-      "sha256": "32f4144aaec14ffb19ba7c8ba4ed0d9cd13643ad55c51dd1648bff57511158cc",
-      "ghi_chu": "V1.3.0: góc hẹp như OneClick (không lẹm, mộng tai vào tới cuối khe); một bộ tính đường dao, G-code nhanh hơn; xếp tay mượt, đường dao đi theo tấm; thẻ tiến trình tính đường dao; hiện đường dao mọi công đoạn; mở hộp nhanh hơn; chạy được SketchUp 2023"
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_CNC_V1.4.0.rbz",
+      "sha256": "84ed2bbee08c42dc44702c350948d83e0340f3c4aefa6aec164373d15c902427",
+      "ghi_chu": "V1.4.0: xếp kín phôi hơn (xếp theo hình thật khi cho xoay), ván cuối dồn góc + 2 vạch kéo chừa phần trống, ván rẻo, khổ ván riêng từng loại, khe hai tấm luôn đủ dao",
+      "cap_nhat": "2026-12-18 09:02"
     }
   }
 }
