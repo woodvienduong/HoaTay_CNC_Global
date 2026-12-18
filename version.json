@@ -11,10 +11,11 @@
     },
     "hoatay_giacong": {
       "name": "HoaTay Gia công",
-      "version": "1.3.0",
-      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_GiaCong_V1.3.rbz",
-      "sha256": "94f6564aacae2a74ce55a87c47f98abe39b1a06e558b12b444fb4c2d8c036dd7",
-      "ghi_chu": "V1.3: Tạo hộc khung lọt lòng theo đường đi hộc, cánh hộc bằng nhau + chặn giữa theo tim khe, hở âm Phủ/Giữa/Lọt lòng; Ẩn tấm / Hiện ẩn"
+      "version": "1.4.0",
+      "url": "https://raw.githubusercontent.com/woodvienduong/HoaTay_CNC_Global/main/releases/HoaTay_GiaCong_V1.4.rbz",
+      "sha256": "452076c16ea0f1d00bc77b3c1438c7df04b07c452bdb54b7c903bb521c030c10",
+      "ghi_chu": "V1.4: co kéo kiểu OneClick, mọi lệnh nhanh dưới 0,1 giây, đổi tên + layer trong Cài đặt, tấm nghiêng (rãnh, trục tấm, cánh hình thang), Bản lề tự nhận A/B/C, số lượng tự động / cố định, né đợt, bỏ giới hạn 4 cánh",
+      "cap_nhat": "2026-12-18 17:45"
     },
     "hoatay_cnc": {
       "name": "HoaTay CNC",
